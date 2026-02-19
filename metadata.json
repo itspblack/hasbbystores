@@ -1,0 +1,8 @@
+
+{
+  "name": "HASBYSTORES - Nigerian Grocery Hub",
+  "description": "A vibrant, modern e-commerce platform for ordering fresh Nigerian groceries, proteins, and household essentials with local payment support.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
